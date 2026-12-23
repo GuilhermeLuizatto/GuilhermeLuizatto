@@ -1,46 +1,42 @@
 # Guilherme Luizatto
 
-**Desenvolvedor Full Stack Júnior · React, TypeScript e Node.js**
+**Profissional de TI · Bacharel em Sistemas de Informação · Inglês avançado**
 
-Bacharel em Sistemas de Informação pela UNISANTA. Desenvolvo aplicações web e busco oportunidades em desenvolvimento full stack e análise de sistemas.
+Desenvolvo aplicações web com banco de dados, nuvem e testes automatizados. Hoje construo o Atendara e a Serifa Labs.
 
-Minha experiência na MSC envolveu análise de dados operacionais, relatórios e comunicação diária em inglês. Na Serifa Lab, atuo como cofundador e desenvolvedor web.
+[Portfólio](https://guilhermeluizatto.github.io) · [LinkedIn](https://www.linkedin.com/in/guilhermeluizatto) · [E-mail](mailto:guilhermeluizatto@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/guilhermeluizatto) · [Serifa Lab](https://serifalabs.com) · [E-mail](mailto:guilhermeluizatto@gmail.com)
+## Habilidades técnicas
 
-## Projetos em destaque
+- **Desenvolvimento:** Python, Django, TypeScript, JavaScript, Node.js, React, Next.js, APIs REST, HTML e CSS.
+- **Bancos de dados:** PostgreSQL, SQL, Firebase (Firestore) e modelagem de dados.
+- **Infraestrutura e nuvem:** Docker, Git, GitHub Actions (CI/CD) e Google Cloud Run.
+- **Segurança e qualidade:** controle de permissões, isolamento de dados e testes automatizados.
 
-### [Atendara](https://github.com/GuilhermeLuizatto/atendara)
+## Projetos
 
-Plataforma em desenvolvimento para organizar agenda, clientes, mensagens e financeiro de profissionais de atendimento.
+### [Atendara](https://atendara.app)
+
+Plataforma de agenda, clientes e financeiro, com assistente de IA para a rotina administrativa. Em validação.
 
 - **Stack:** Next.js, React, TypeScript, Firebase e Cloud Functions.
-- **O que explorar:** isolamento por organização, permissões, regras administrativas e testes.
-- **Estágio:** demonstração; assistente e provedor de mensagens simulados, cobrança em modo de testes.
-- Desenvolvimento com assistência de IA e coautorias registradas no histórico.
+- **Destaques:** isolamento de dados por organização, permissões por perfil, trilha de auditoria, integração com Google Calendar, testes e publicação automatizados.
+- Desenvolvido com assistência de IA e coautorias registradas no histórico. O código é privado.
 
-[Arquitetura](https://github.com/GuilhermeLuizatto/atendara/blob/main/docs/ARCHITECTURE.md) · [Histórico](https://github.com/GuilhermeLuizatto/atendara/commits/main/)
+### Cascata Barber
 
-### Azis / Projeto Integrador — contribuições em projeto acadêmico colaborativo
+Aplicação web para iPhone (PWA) com agenda, clientes, estoque e financeiro de uma barbearia. Piloto publicado no Google Cloud.
 
-Plataforma de tarefas e gamificação com **React, TypeScript, Node.js/Express e PostgreSQL**.
+- **Stack:** Python, Django, HTMX e PostgreSQL. O código é privado.
 
-Minhas contribuições registradas estão em duas versões:
+### Projeto Integrador
 
-- **[prj-integrador](https://github.com/GuilhermeLuizatto/prj-integrador):** API de tarefas e integração com Kanban; importação de usuários e regras de hierarquia. Exemplos: [tarefas/Kanban](https://github.com/GuilhermeLuizatto/prj-integrador/commit/de90ff941d711e1df73eac753ec6e55f038d72d8) e [permissões/importação](https://github.com/GuilhermeLuizatto/prj-integrador/commit/6438680955acdfaee25c499f2842f91ac6dd0fda).
-- **[Projeto_Integrador](https://github.com/GuilhermeLuizatto/Projeto_Integrador):** ajustes de perfil, pontos e prazos no Kanban; correções de inicialização e persistência do banco. Exemplos: [perfil/Kanban](https://github.com/GuilhermeLuizatto/Projeto_Integrador/commit/48ce4860b6de50bd49d6af4ab524bd2d1b919261) e [persistência](https://github.com/GuilhermeLuizatto/Projeto_Integrador/commit/b73be3e1006bdce5abf53acbe1d0ce6fe2ff0710), com coautoria de Copilot registrada.
+Plataforma acadêmica de tarefas, feita em equipe com React, TypeScript, Node.js/Express e PostgreSQL.
 
-O [Azis mantido por LariWerneck](https://github.com/LariWerneck/Azis) é uma referência do projeto do grupo. Os links acima identificam as alterações atribuídas à minha conta; o trabalho é colaborativo.
+- **[prj-integrador](https://github.com/GuilhermeLuizatto/prj-integrador):** API de tarefas, Kanban, importação de usuários e regras de hierarquia. Exemplos: [tarefas e Kanban](https://github.com/GuilhermeLuizatto/prj-integrador/commit/de90ff941d711e1df73eac753ec6e55f038d72d8) e [permissões e importação](https://github.com/GuilhermeLuizatto/prj-integrador/commit/6438680955acdfaee25c499f2842f91ac6dd0fda).
+- **[Projeto_Integrador](https://github.com/GuilhermeLuizatto/Projeto_Integrador):** ajustes de perfil e prazos, e correções na persistência do banco. Exemplos: [perfil e Kanban](https://github.com/GuilhermeLuizatto/Projeto_Integrador/commit/48ce4860b6de50bd49d6af4ab524bd2d1b919261) e [persistência](https://github.com/GuilhermeLuizatto/Projeto_Integrador/commit/b73be3e1006bdce5abf53acbe1d0ce6fe2ff0710), com coautoria de Copilot registrada.
 
-## Tecnologias
+## Experiência corporativa e formação
 
-- **Nos projetos em destaque:** React, TypeScript, JavaScript, Node.js, Express, Next.js, PostgreSQL, Firebase, Docker e Git.
-- **Experiência web:** Astro, HTML e CSS.
-- **Formação acadêmica:** projetos Android em Kotlin.
-
-## Sobre mim
-
-- Sistemas de Informação — UNISANTA, concluído em julho de 2026.
-- MSC Mediterranean Shipping Company — experiência com dados operacionais de agosto de 2023 a abril de 2026.
-- Inglês avançado, com uso profissional.
-- Interesse em oportunidades remotas e híbridas.
+- **MSC Mediterranean Shipping Company** (2023 a 2026): dados operacionais em sistemas corporativos, com meta diária e inglês todos os dias.
+- **Sistemas de Informação, UNISANTA:** concluído em julho de 2026.
